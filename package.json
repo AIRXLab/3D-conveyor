@@ -1,0 +1,8 @@
+{
+  "name": "conveyor-3d-system",
+  "version": "1.1.0",
+  "description": "白色工业传送带 3D 数字孪生系统 (视觉污渍检测 + 气刀剥离清洗)",
+  "scripts": {
+    "dev": "npx serve . -l 5173"
+  }
+}
